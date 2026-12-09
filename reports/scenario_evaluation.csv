@@ -1,0 +1,6 @@
+scenario,total_records,flagged_records,flagged_percentage
+endpoint_enumeration,200,200,100.0
+normal,1500,15,1.0
+rapid_reconnaissance,200,200,100.0
+repeated_failures,200,200,100.0
+sensitive_resource_probing,200,200,100.0

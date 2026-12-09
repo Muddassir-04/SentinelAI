@@ -1,0 +1,10 @@
+{
+    "precision": 0.9876543209876543,
+    "recall": 1.0,
+    "f1_score": 0.9937888198757764,
+    "roc_auc": 1.0,
+    "anomaly_threshold": 0.12736792084659862,
+    "training_records": 1200,
+    "validation_records": 150,
+    "testing_records": 310
+}

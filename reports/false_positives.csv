@@ -1,0 +1,16 @@
+user_id,scenario,anomaly_score,risk_score,risk_level,prediction,explanation,actual_label,predicted_label
+user_033,normal,0.14477623479353774,49.51,Medium,Suspicious,Multivariate anomaly detected; no individual feature crossed its baseline,0,1
+user_077,normal,0.13148809402986672,42.27,Medium,Suspicious,High request failure rate,0,1
+user_040,normal,0.158038410668486,56.47,Medium,Suspicious,High request failure rate,0,1
+user_033,normal,0.14165767320825529,47.83,Medium,Suspicious,Multivariate anomaly detected; no individual feature crossed its baseline,0,1
+user_096,normal,0.14085238580325343,47.39,Medium,Suspicious,High request failure rate,0,1
+user_038,normal,0.12760215028660216,40.13,Medium,Suspicious,Multivariate anomaly detected; no individual feature crossed its baseline,0,1
+user_033,normal,0.13742099304707966,45.53,Medium,Suspicious,High request failure rate,0,1
+user_026,normal,0.14435593502170918,49.29,Medium,Suspicious,High request failure rate,0,1
+user_084,normal,0.13028261801203223,41.61,Medium,Suspicious,High number of failed requests,0,1
+user_069,normal,0.1438053873080123,48.99,Medium,Suspicious,High request failure rate,0,1
+user_098,normal,0.13018617190032156,41.55,Medium,Suspicious,High number of failed requests,0,1
+user_030,normal,0.15322528811529434,53.99,Medium,Suspicious,High request failure rate,0,1
+user_041,normal,0.13033080157099852,41.63,Medium,Suspicious,High request failure rate,0,1
+user_004,normal,0.1358544397815853,44.67,Medium,Suspicious,Multivariate anomaly detected; no individual feature crossed its baseline,0,1
+user_032,normal,0.14747248266421875,50.96,Medium,Suspicious,Multivariate anomaly detected; no individual feature crossed its baseline,0,1
